@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrhym4386-code.github.io/adcostindex/sitemap.xml
