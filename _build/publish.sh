@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# Build the site and publish it to both hosts.
+# Needs NETLIFY_TOKEN and GITHUB_TOKEN in the environment. Never commit tokens.
+# Usage: NETLIFY_TOKEN=... GITHUB_TOKEN=... ./_build/publish.sh "page: topic"
+set -euo pipefail
+MSG="${1:-publish}"
+DIR="$(cd "$(dirname "$0")/.." && pwd)"   # repo root
+WORK="$(mktemp -d)"
+cd "$DIR/_build"
+
+python3 build.py                                    # -> _build/site  (Netlify copy)
+ACI_OUT="$WORK/site-gh" \
+ACI_BASE="https://mrhym4386-code.github.io/adcostindex/" python3 build.py
+
+echo "== netlify"
+(cd site && zip -qr "$WORK/site.zip" .)
+curl -sS -X POST \
+  -H "Authorization: Bearer $NETLIFY_TOKEN" \
+  -H "Content-Type: application/zip" \
+  --data-binary @"$WORK/site.zip" \
+  "https://api.netlify.com/api/v1/sites/b3ee3d7b-4c3f-4d03-9bda-24016fb3e4a7/deploys" \
+  | python3 -c "import json,sys; d=json.load(sys.stdin); print('deploy', d.get('id'), d.get('state'))"
+
+echo "== github pages"
+cd "$DIR"
+find . -maxdepth 1 -type f ! -name '.gitignore' -delete
+cp -a "$WORK/site-gh/." .
+touch .nojekyll
+git add -A
+git commit -qm "$MSG" || echo "nothing to commit"
+git push origin main
+
+echo "== verify"
+sleep 20
+for u in https://adcostindex.netlify.app/ https://mrhym4386-code.github.io/adcostindex/; do
+  echo "$(curl -s -o /dev/null -w '%{http_code}' "$u") $u"
+done
