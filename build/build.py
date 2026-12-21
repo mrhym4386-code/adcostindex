@@ -2,12 +2,13 @@
 """Build the static preview site: pillar page + two vertical pages."""
 import os, html, json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import content_more1, content_more2, content_more3, content_more4
+import content_more1, content_more2, content_more3, content_more4, content_more5
 
 OUT = os.environ.get("ACI_OUT") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 os.makedirs(OUT, exist_ok=True)
 
 BASE = os.environ.get("ACI_BASE", "https://adcostindex.netlify.app/")
+CANON = os.environ.get("ACI_CANON", "https://adcostindex.netlify.app/")
 
 UPDATED = "21 December 2026"
 DATA_MONTH = "October 2026"
@@ -468,10 +469,15 @@ pages = {
     "privacy.html": page("Privacy policy | Ad Cost Index", "How Ad Cost Index handles personal data and advertising cookies.", privacy_body),
 }
 
-for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES:
+for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES + content_more5.PAGES:
     pages[_p["slug"]] = page(_p["title"], _p["desc"], _p["body"])
 
 for name, content in pages.items():
+    # Both hosts serve the same pages. Netlify is the primary, so every copy
+    # carries a canonical pointing there; otherwise the mirror competes with it.
+    cpath = "" if name == "index.html" else name
+    content = content.replace(
+        "</head>", f'<link rel="canonical" href="{CANON}{cpath}">\n</head>', 1)
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         f.write(content)
 

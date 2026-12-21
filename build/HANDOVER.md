@@ -11,9 +11,13 @@ This repository is the published site **and** its build. Everything needed to ad
 
 Both carry the same pages. The GitHub copy exists because netlify.app is not reachable on the owner's Egyptian connection; it is also on the public suffix list, so it is an eligible AdSense site in its own right.
 
+## Which host is primary
+
+Netlify is the primary host; GitHub Pages is the mirror. Netlify rewrites the HTML it serves (it injects a comment and a script, and answers both `/about.html` and `/about`), so the same page has two URLs across the two hosts. To stop them competing as duplicates, `build.py` writes a `rel="canonical"` into every page pointing at `https://adcostindex.netlify.app/` (`ACI_CANON` overrides it). Change the canonical only together with the host you actually want indexed.
+
 ## Build
 
-`build/build.py` generates the whole site. Page content lives in `build/content_more1.py`, `content_more2.py`, `content_more3.py` — one `PAGES.append(dict(slug=..., title=..., desc=..., body=...))` per page. Add a new file or append to the newest one, then import it in `build.py` (`import content_moreN` and the `for _p in ...` line).
+`build/build.py` generates the whole site. Page content lives in `build/content_more1.py` through `content_more5.py` — one `PAGES.append(dict(slug=..., title=..., desc=..., body=...))` per page. Add a new file or append to the newest one, then import it in `build.py` (`import content_moreN` and the `for _p in ...` line).
 
 `build.py` writes to `build/site` by default. `ACI_OUT` overrides the output directory and `ACI_BASE` overrides the absolute base used in `sitemap.xml` and `robots.txt` (internal links are relative, so nothing else depends on it).
 
