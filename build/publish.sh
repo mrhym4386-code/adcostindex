@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Build the site and publish it to both hosts.
 # Needs NETLIFY_TOKEN and GITHUB_TOKEN in the environment. Never commit tokens.
-# Usage: NETLIFY_TOKEN=... GITHUB_TOKEN=... ./_build/publish.sh "page: topic"
+# Usage: NETLIFY_TOKEN=... GITHUB_TOKEN=... ./build/publish.sh "page: topic"
 set -euo pipefail
 MSG="${1:-publish}"
 DIR="$(cd "$(dirname "$0")/.." && pwd)"   # repo root
 WORK="$(mktemp -d)"
 cd "$DIR/_build"
 
-python3 build.py                                    # -> _build/site  (Netlify copy)
+python3 build.py                                    # -> build/site  (Netlify copy)
 ACI_OUT="$WORK/site-gh" \
 ACI_BASE="https://mrhym4386-code.github.io/adcostindex/" python3 build.py
 

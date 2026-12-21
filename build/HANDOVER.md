@@ -1,6 +1,6 @@
 # Ad Cost Index — how to publish a new page
 
-This repository is the published site **and** its build. Everything needed to add a page is in `_build/`.
+This repository is the published site **and** its build. Everything needed to add a page is in `build/`.
 
 ## The two live targets
 
@@ -13,14 +13,14 @@ Both carry the same pages. The GitHub copy exists because netlify.app is not rea
 
 ## Build
 
-`_build/build.py` generates the whole site. Page content lives in `_build/content_more1.py`, `content_more2.py`, `content_more3.py` — one `PAGES.append(dict(slug=..., title=..., desc=..., body=...))` per page. Add a new file or append to the newest one, then import it in `build.py` (`import content_moreN` and the `for _p in ...` line).
+`build/build.py` generates the whole site. Page content lives in `build/content_more1.py`, `content_more2.py`, `content_more3.py` — one `PAGES.append(dict(slug=..., title=..., desc=..., body=...))` per page. Add a new file or append to the newest one, then import it in `build.py` (`import content_moreN` and the `for _p in ...` line).
 
-`build.py` writes to `_build/site` by default. `ACI_OUT` overrides the output directory and `ACI_BASE` overrides the absolute base used in `sitemap.xml` and `robots.txt` (internal links are relative, so nothing else depends on it).
+`build.py` writes to `build/site` by default. `ACI_OUT` overrides the output directory and `ACI_BASE` overrides the absolute base used in `sitemap.xml` and `robots.txt` (internal links are relative, so nothing else depends on it).
 
 ## Publish
 
 ```bash
-NETLIFY_TOKEN=... GITHUB_TOKEN=... ./_build/publish.sh "page: <topic>"
+NETLIFY_TOKEN=... GITHUB_TOKEN=... ./build/publish.sh "page: <topic>"
 ```
 
 It builds both variants, uploads the zip to Netlify, copies the mirror build into the repo root, commits and pushes, then checks both URLs return 200.
