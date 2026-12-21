@@ -25,13 +25,11 @@ NETLIFY_TOKEN=... GITHUB_TOKEN=... ./build/publish.sh "page: <topic>"
 
 It builds both variants, uploads the zip to Netlify, copies the mirror build into the repo root, commits and pushes, then checks both URLs return 200.
 
-## Credentials — never committed, never printed
+## Credentials
 
-- **Netlify**: account `mrhym4386@gmail.com` (free plan, team "mrhym4386's team"). Password is in the owner's Instinct vault as **"Netlify — mrhym4386@gmail.com"**. Sign in at app.netlify.com, then User settings → Applications → Personal access tokens → New access token. Use it as `NETLIFY_TOKEN` for the session, then delete it.
-- **GitHub**: account `mrhym4386-code`. Password in the vault as **"GitHub — mrhym4386-code"**. Sign in, then Settings → Developer settings → Fine-grained tokens → Generate new token: repository access "Only select repositories → mrhym4386-code/adcostindex", permission Contents = Read and write (Metadata is automatic). Use as `GITHUB_TOKEN`, delete when done.
-- Sudo mode on GitHub asks for an email code; it arrives at the owner's Gmail and can be read from his connected inbox.
+Deploy tokens are never committed to this repository and never written into the site. A new agent gets its own per-session tokens by signing in to the two accounts through the owner's Instinct vault; the exact account, vault item and token-creation steps are in the task handover message, not in this public file.
 
-Tokens are per-session. Do not store them in the repo, in the site, or in chat.
+Tokens are per-session: create, use, delete.
 
 ## Quality bar for a page
 
