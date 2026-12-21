@@ -6,7 +6,7 @@ set -euo pipefail
 MSG="${1:-publish}"
 DIR="$(cd "$(dirname "$0")/.." && pwd)"   # repo root
 WORK="$(mktemp -d)"
-cd "$DIR/_build"
+cd "$DIR/build"
 
 python3 build.py                                    # -> build/site  (Netlify copy)
 ACI_OUT="$WORK/site-gh" \
