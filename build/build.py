@@ -2,7 +2,7 @@
 """Build the static preview site: pillar page + two vertical pages."""
 import os, html, json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import content_more1, content_more2, content_more3
+import content_more1, content_more2, content_more3, content_more4
 
 OUT = os.environ.get("ACI_OUT") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 os.makedirs(OUT, exist_ok=True)
@@ -145,8 +145,11 @@ def footer(prefix=""):
 <div class="footcol">
 <strong>Site</strong>
 <a href="{prefix}about.html">About</a>
+<a href="{prefix}author.html">Author</a>
+<a href="{prefix}editorial-policy.html">Editorial policy</a>
 <a href="{prefix}contact.html">Contact</a>
 <a href="{prefix}privacy.html">Privacy</a>
+<a href="{prefix}terms.html">Terms</a>
 <a href="#" id="cookie-settings">Cookie settings</a>
 </div>
 </div>
@@ -416,8 +419,8 @@ about_body = f"""
 <h1>About this index</h1>
 <p class="lede">A monthly record of what paid search costs in the UK, industry by industry, and what those clicks turn into.</p>
 <p>Most UK businesses set a Google Ads budget from a number someone remembered two years ago. Click prices move faster than that: in October 2026 alone, plumbers' clicks fell 12.7% while builders' rose 30.4%, and over the year accountants' clicks nearly doubled. This index tracks the movement and translates it into the two numbers a business owner can act on: cost per enquiry and cost per booked job.</p>
-<p>It is compiled by Raheim Younis, a Google Ads specialist who manages Google Ads accounts for service businesses, currently in the Gulf. The click prices are drawn from the Peak Digital UK PPC Index and other published benchmark sets, always attributed. The derived figures, the cost per enquiry and cost per booked job calculations, are ours, and every assumption behind them is printed next to the table it appears in.</p>
-<p>The index is rebuilt every month. If a number here is wrong, it will be corrected and the correction noted on the page.</p>
+<p>It is compiled by <a href="author.html">Raheim Younis</a>, a Google Ads specialist who manages Google Ads accounts for service businesses. He writes from Egypt, for readers in the UK and Ireland. The click prices are drawn from the Peak Digital UK PPC Index and other published benchmark sets, always attributed. The derived figures, the cost per enquiry and cost per booked job calculations, are ours, and every assumption behind them is printed next to the table it appears in.</p>
+<p>The index is rebuilt every month. If a number here is wrong, it will be corrected and the correction noted on the page; the standard we hold ourselves to is in the <a href="editorial-policy.html">editorial policy</a>. No business pays to appear here, and no advertiser has any say in what is published.</p>
 <p>Written and edited in Egypt. Readers in the UK and Ireland.</p>
 """
 
@@ -465,7 +468,7 @@ pages = {
     "privacy.html": page("Privacy policy | Ad Cost Index", "How Ad Cost Index handles personal data and advertising cookies.", privacy_body),
 }
 
-for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES:
+for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES:
     pages[_p["slug"]] = page(_p["title"], _p["desc"], _p["body"])
 
 for name, content in pages.items():
