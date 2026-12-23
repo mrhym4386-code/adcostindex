@@ -288,7 +288,7 @@ pillar_body = f"""
 plumb_body = f"""
 <h1>Google Ads for plumbers in the UK: click, lead and booked job costs</h1>
 <p class="lede">Plumbing clicks averaged &pound;4.87 in October 2026. Here is what that turns into at the enquiry and the booked job, and which services can carry it.</p>
-<div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated {UPDATED}</span><span>6 min read</span></div>
+<div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated 23 December 2026</span><span>6 min read</span></div>
 
 <div class="keyfig">
 <div><b>&pound;4.87</b><small>Average click</small></div>
@@ -321,18 +321,19 @@ plumb_body = f"""
 <table>
 <thead><tr><th>Service</th><th>Lead cost</th><th class="sm-hide">Job value</th><th>Verdict at &pound;4.87</th></tr></thead>
 <tbody>
-<tr><td>Boiler service and gas safety</td><td>&pound;6&ndash;&pound;14</td><td class="sm-hide">&pound;80&ndash;&pound;150</td><td>Only on repeat and contract work</td></tr>
-<tr><td>Emergency call-out</td><td>&pound;8&ndash;&pound;18</td><td class="sm-hide">&pound;120&ndash;&pound;400</td><td>Works, if someone answers the phone</td></tr>
-<tr><td>Boiler installation</td><td>&pound;15&ndash;&pound;35</td><td class="sm-hide">&pound;2,000&ndash;&pound;4,000</td><td>The strongest use of the budget</td></tr>
-<tr><td>Bathroom installation</td><td>&pound;20&ndash;&pound;40</td><td class="sm-hide">&pound;4,000&ndash;&pound;8,000</td><td>Strong, but slow to close</td></tr>
-<tr><td>Air source heat pump</td><td>&pound;25&ndash;&pound;60</td><td class="sm-hide">&pound;8,000&ndash;&pound;14,000</td><td>Worth it with grant-literate follow-up</td></tr>
-<tr><td>Landlord and commercial contracts</td><td>&pound;40&ndash;&pound;120</td><td class="sm-hide">Annual, recurring</td><td>Best long-term return</td></tr>
+<tr><td>Boiler service and gas safety</td><td>&pound;6&ndash;&pound;14</td><td class="sm-hide">&pound;120&ndash;&pound;600</td><td>Only on repeat and contract work</td></tr>
+<tr><td>Emergency call-out</td><td>&pound;8&ndash;&pound;18</td><td class="sm-hide">&pound;120&ndash;&pound;450</td><td>Works, if someone answers the phone</td></tr>
+<tr><td>Boiler installation</td><td>&pound;15&ndash;&pound;35</td><td class="sm-hide">&pound;2,000&ndash;&pound;4,500</td><td>The strongest use of the budget</td></tr>
+<tr><td>Bathroom installation</td><td>&pound;20&ndash;&pound;40</td><td class="sm-hide">&pound;4,500&ndash;&pound;15,000</td><td>Strong, but slow to close</td></tr>
+<tr><td>Air source heat pump</td><td>&pound;25&ndash;&pound;60</td><td class="sm-hide">&pound;8,000&ndash;&pound;15,000</td><td>Worth it with grant-literate follow-up</td></tr>
+<tr><td>Landlord and commercial contracts</td><td>&pound;40&ndash;&pound;120</td><td class="sm-hide">&pound;2,000&ndash;&pound;50,000+</td><td>Best long-term return</td></tr>
 </tbody>
 </table>
 </div>
-<p class="note">Lead costs and job values: Upscale Lead Marketing's UK plumbing and heating benchmarks, October 2026. Verdicts are ours.</p>
+<p class="note">Lead costs by service: Upscale Lead Marketing, UK cost per lead by sector, October 2026. Job values by service: Upscale Lead Marketing's plumbing and heating lead generation page, accessed 23 December 2026. Verdicts are ours.</p>
+<p class="note">Correction, 23 December 2026: the job values in this table were replaced with the figures the source publishes. The earlier figures were lower than the published values, most of all for bathroom installations.</p>
 
-<p>A &pound;10 lead for a &pound;95 boiler service sounds fine until you count the van, the gas certificate and the hour of driving. A &pound;40 lead for a &pound;6,000 bathroom is a rounding error. If the budget is &pound;500 a month, it belongs on installations and contracts, not on servicing.</p>
+<p>A &pound;10 lead for a &pound;120 boiler service sounds fine until you count the van, the gas certificate and the hour of driving. A &pound;40 lead for a &pound;9,000 bathroom is a rounding error. If the budget is &pound;500 a month, it belongs on installations and contracts, not on servicing.</p>
 
 <h2>The three things that decide whether this works</h2>
 <h3>Answer the phone</h3>
@@ -351,7 +352,7 @@ plumb_body = f"""
 <h2>Sources</h2>
 <ul>
 <li>Click prices: Peak Digital UK PPC Index, {DATA_MONTH}.</li>
-<li>Lead costs by service and job values: Upscale Lead Marketing, UK cost per lead by sector, October 2026.</li>
+<li>Lead costs by service: Upscale Lead Marketing, UK cost per lead by sector, October 2026. Job values by service: Upscale Lead Marketing, plumbing and heating lead generation page, accessed 23 December 2026.</li>
 <li>Channel lead costs and cost per booked job: Tradesmith, cost per lead for UK tradespeople, June 2026.</li>
 </ul>
 """
