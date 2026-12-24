@@ -109,6 +109,12 @@ a{color:var(--accent)}
  .sm-hide{display:none}
  .tablewrap{border-radius:8px}
 }
+@media(max-width:640px){
+ .cookie{padding:14px 16px 68px}
+ .cookie-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+ .cookie-actions button{width:100%;padding:13px 16px;font-size:15px;border-radius:8px}
+ .cookie-actions a{align-self:center;margin-top:2px}
+}
 """
 
 def money(v):
