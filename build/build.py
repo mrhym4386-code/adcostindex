@@ -2,7 +2,7 @@
 """Build the static preview site: pillar page + two vertical pages."""
 import os, html, json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import content_more1, content_more2, content_more3, content_more4, content_more5, content_more6
+import content_more1, content_more2, content_more3, content_more4, content_more5, content_more6, content_more7
 
 OUT = os.environ.get("ACI_OUT") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 os.makedirs(OUT, exist_ok=True)
@@ -218,7 +218,7 @@ pillar_body = f"""
 <p class="lede">The October 2026 index: average cost per click across 19 UK industries, what that works out to per enquiry, and the conversion rate you need to make the numbers stack up.</p>
 <div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated {UPDATED}</span><span>19 industries, 462 keywords</span></div>
 
-<p>Across the 19 industries tracked, the average cost per click in October 2026 was <strong>&pound;4.53</strong>. The cheapest clicks were mortgage brokers at &pound;1.40. The most expensive were solicitors at &pound;16.70, and their long-tail keywords cost even more, at &pound;20.17.</p>
+<p>Across the 19 industries tracked, the average cost per click in October 2026 was <strong>&pound;4.53</strong>. The cheapest clicks were mortgage brokers at &pound;1.40. The most expensive were solicitors at &pound;16.70, and the flat average across their keyword basket is even higher, at &pound;20.17. The two averages are explained on <a href="one-keyword-basket-two-click-prices.html">this page</a>.</p>
 
 <p>A click price on its own tells a business owner very little. What matters is how many clicks &pound;1,000 buys, and how many of those turn into an enquiry you can answer. Both columns are in the table below.</p>
 
@@ -231,7 +231,7 @@ pillar_body = f"""
 <h2>The full index</h2>
 <div class="tablewrap">
 <table>
-<thead><tr><th>Industry</th><th>Avg click</th><th class="sm-hide">Long-tail</th><th class="sm-hide">Clicks per &pound;1,000</th><th>Cost per enquiry at 10%</th><th class="sm-hide">Change on year</th></tr></thead>
+<thead><tr><th>Industry</th><th>Avg click</th><th class="sm-hide">Flat average</th><th class="sm-hide">Clicks per &pound;1,000</th><th>Cost per enquiry at 10%</th><th class="sm-hide">Change on year</th></tr></thead>
 <tbody>
 {cpc_rows}
 </tbody>
@@ -257,12 +257,12 @@ pillar_body = f"""
 <p>The pattern is worth sitting with. Plumbers, roofers and dentists only need about 7% of clicks to become enquiries for their lead cost to land on the market average. Solicitors need around 17%, and accountants around 21%. Their clicks are so expensive that the published lead cost only works if a large share of clicks convert, which is why legal and accountancy campaigns live or die on landing pages and intake, not on keyword lists.</p>
 
 <h2>Three things the index shows that most accounts ignore</h2>
-<h3>1. Long-tail keywords are not always cheaper</h3>
-<p>In 12 of the 19 industries the long-tail keywords cost more per click than the head terms. B2B SaaS is the extreme case: &pound;5.46 for head terms against &pound;14.93 for long-tail. Builders pay &pound;7.81 against &pound;4.44, and solicitors pay &pound;20.17 against &pound;16.70. The old advice to escape competition through long-tail keywords is wrong in a lot of UK verticals now.</p>
+<h3>1. Two averages of one basket, and they disagree</h3>
+<p>Every industry here is tracked with a basket of 23 to 25 keywords, and the index reports two averages of that one basket: one weighted by search volume, one flat. In 12 of the 19 industries the flat average is the higher of the two. B2B SaaS is the extreme case, &pound;14.93 against &pound;5.46; builders are &pound;7.81 against &pound;4.44, and solicitors &pound;20.17 against &pound;16.70. The gap measures how the expensive keywords sit against search volume rather than a difference between two keyword sets, and <a href="one-keyword-basket-two-click-prices.html">this page works through what that does to a benchmark comparison</a>.</p>
 <h3>2. The cheap-click industries are cheap for a reason</h3>
 <p>Mortgage brokers at &pound;1.40, car dealers at &pound;1.54 and estate agents at &pound;1.58 look like bargains. They are also the three verticals with the heaviest reliance on portals and comparison sites, where a click is the start of a long, low-intent journey. A cheap click that never books anything is the most expensive thing in the account.</p>
 <h3>3. Prices move fast, and one year is a long time</h3>
-<p>Accountants' clicks went up 96.5% year on year. Lettings agents' long-tail clicks went up 99.0%. Plumbers' head-term clicks fell 12.7% in a single month. Any budget set from last year's numbers is a guess, which is the reason this index is rebuilt every month.</p>
+<p>Accountants' clicks went up 96.5% year on year. Lettings agents' flat-average clicks went up 99.0%. Plumbers' head-term clicks fell 12.7% in a single month. Any budget set from last year's numbers is a guess, which is the reason this index is rebuilt every month.</p>
 
 <div class="cta">
 <h2>Want your own numbers next to these?</h2>
@@ -296,7 +296,7 @@ plumb_body = f"""
 <div><b>&pound;18&ndash;50</b><small>Published cost per lead</small></div>
 </div>
 
-<p>Plumbing sits in the middle of the UK click-price table: &pound;4.87 average, &pound;4.76 on long-tail terms, up 4.3% on the year but down 12.7% in October alone. That volatility is normal in a vertical where heating-season demand and a handful of national brands set the pace.</p>
+<p>Plumbing sits in the middle of the UK click-price table: &pound;4.87 average, &pound;4.76 on the flat average of the same basket, up 4.3% on the year but down 12.7% in October alone. That volatility is normal in a vertical where heating-season demand and a handful of national brands set the pace.</p>
 
 <h2>From clicks to enquiries</h2>
 <p>The same &pound;4.87 buys you 205 clicks for &pound;1,000. What those clicks turn into depends entirely on the page and the phone.</p>
@@ -360,7 +360,7 @@ plumb_body = f"""
 # ---------------------------------------------------------------- solicitors
 sol_body = f"""
 <h1>Google Ads for solicitors: what a case costs to win</h1>
-<p class="lede">Solicitors pay more per click than any other UK industry: &pound;16.70 on average, &pound;20.17 on long-tail terms. At those prices the arithmetic of a case changes completely.</p>
+<p class="lede">Solicitors pay more per click than any other UK industry: &pound;16.70 on average, &pound;20.17 on the flat average of the same keywords. At those prices the arithmetic of a case changes completely.</p>
 <div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated {UPDATED}</span><span>6 min read</span></div>
 
 <div class="keyfig">
@@ -371,7 +371,7 @@ sol_body = f"""
 
 <p>Solicitors top the UK click-price table by a wide margin. The next most expensive industry, accountancy, pays &pound;15.44; conveyancing pays &pound;15.22. All three sit in the same band because they are bidding for the same thing: a person with a legal problem and a fee worth several hundred to several thousand pounds.</p>
 
-<p>The long-tail premium is the detail most solicitors miss. At &pound;20.17, long-tail legal keywords cost 21% more than head terms. There is no cheap corner of this auction to hide in.</p>
+<p>The spread inside the basket is the detail most solicitors miss. The flat average of the same keywords is &pound;20.17 against a volume-weighted &pound;16.70, so the typical keyword in the basket is dearer than the headline figure suggests: the searches solicitors bid hardest on are not the ones with the search volume. There is no cheap corner of this auction to hide in.</p>
 
 <h2>&pound;1,000 of budget, in clicks and cases</h2>
 <div class="tablewrap">
@@ -470,7 +470,7 @@ pages = {
     "privacy.html": page("Privacy policy | Ad Cost Index", "How Ad Cost Index handles personal data and advertising cookies.", privacy_body),
 }
 
-for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES + content_more5.PAGES + content_more6.PAGES:
+for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES + content_more5.PAGES + content_more6.PAGES + content_more7.PAGES:
     pages[_p["slug"]] = page(_p["title"], _p["desc"], _p["body"])
 
 for name, content in pages.items():

@@ -5,19 +5,19 @@ PAGES = []
 PAGES.append(dict(
     slug="google-ads-for-accountants-uk.html",
     title="Google Ads for accountants UK: click and client costs | Ad Cost Index",
-    desc="UK accountancy clicks averaged GBP 15.44 in October 2026 and long-tail terms rose 96% in a year. What a client costs to win and which services can carry the click.",
+    desc="UK accountancy clicks averaged GBP 15.44 in October 2026 and the flat average across the same basket rose 96% in a year. What a client costs to win and which services can carry the click.",
     body="""
 <h1>Google Ads for accountants: what a client costs to win</h1>
-<p class="lede">Accountancy has the second most expensive clicks in the UK at &pound;15.44, and the fastest-rising long-tail prices in the index: up 96.5% in a year. That combination decides everything about how an accountancy campaign should be run.</p>
+<p class="lede">Accountancy has the second most expensive clicks in the UK at &pound;15.44, and the fastest-rising flat-average prices in the index: up 96.5% in a year. That combination decides everything about how an accountancy campaign should be run.</p>
 <div class="meta"><span>Data: October 2026</span><span>Updated 21 December 2026</span><span>6 min read</span></div>
 
 <div class="keyfig">
 <div><b>&pound;15.44</b><small>Average click</small></div>
 <div><b>65</b><small>Clicks per &pound;1,000</small></div>
-<div><b>+96.5%</b><small>Long-tail, on the year</small></div>
+<div><b>+96.5%</b><small>Flat average, on the year</small></div>
 </div>
 
-<p>Only solicitors pay more per click than accountants in the October 2026 index, and the two are close: &pound;16.70 against &pound;15.44. Long-tail accountancy terms &mdash; the more specific searches &mdash; averaged &pound;16.26, slightly more than the head terms, which is unusual. In most industries the specific search is the cheaper one because fewer advertisers want it. In accountancy the long tail is where the buyers are, and the market has noticed.</p>
+<p>Only solicitors pay more per click than accountants in the October 2026 index, and the two are close: &pound;16.70 against &pound;15.44. The flat average across the same keyword basket was &pound;16.26, slightly more than the volume-weighted &pound;15.44, so the dearer accountancy keywords carry less search volume than the cheap ones. That is a narrower spread than most of the index, which reads as competition spread evenly across the basket rather than concentrated in the head terms.</p>
 
 <h2>The year that changed the auction</h2>
 <div class="tablewrap">
@@ -25,7 +25,7 @@ PAGES.append(dict(
 <thead><tr><th>Measure</th><th>October 2026</th><th class="sm-hide">Month on month</th><th>Year on year</th></tr></thead>
 <tbody>
 <tr><td>Average click</td><td>&pound;15.44</td><td class="sm-hide">+21.7%</td><td>+96.5%</td></tr>
-<tr><td>Long-tail click</td><td>&pound;16.26</td><td class="sm-hide">+21.7%</td><td>+96.5%</td></tr>
+<tr><td>Flat-average click</td><td>&pound;16.26</td><td class="sm-hide">+21.7%</td><td>+96.5%</td></tr>
 <tr><td>Solicitors, for comparison</td><td>&pound;16.70</td><td class="sm-hide">&minus;6.3%</td><td>&minus;3.2%</td></tr>
 </tbody>
 </table>
@@ -75,8 +75,8 @@ PAGES.append(dict(
 <li><strong>Tax investigation and R&amp;D advice</strong>: low volume, high fee, and the searches are specific enough that a &pound;16 click is cheap. Worth a small, tightly themed campaign even at a handful of clicks a week.</li>
 </ul>
 
-<h2>What to do about the long-tail rise</h2>
-<p>A 96.5% rise in long-tail prices is the market telling you that the specific searches are now the contested ones. Three responses, in order of how much they change the numbers:</p>
+<h2>What to do about a 96.5% rise</h2>
+<p>A rise that steep across the whole basket says accountancy searches are contested everywhere, not just at the head. Three responses, in order of how much they change the numbers:</p>
 <ol>
 <li><strong>Stop bidding on the generic head terms.</strong> "Accountant near me" at &pound;15 a click is a comparison shopper. The exact service plus the town, or the exact service plus the problem ("limited company accounts northampton"), is a buyer.</li>
 <li><strong>One landing page per service.</strong> A single home page cannot answer a self-assessment query and an R&amp;D query with the same words. The page is what converts the click you have already paid for.</li>

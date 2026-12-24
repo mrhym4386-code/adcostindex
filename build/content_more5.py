@@ -22,7 +22,7 @@ PAGES.append(dict(
 <h2>The four property-facing verticals</h2>
 <div class="tablewrap">
 <table>
-<thead><tr><th>Industry</th><th>Average click</th><th class="sm-hide">Long-tail click</th><th class="sm-hide">Change on month</th><th>Change on year</th></tr></thead>
+<thead><tr><th>Industry</th><th>Average click</th><th class="sm-hide">Flat-average click</th><th class="sm-hide">Change on month</th><th>Change on year</th></tr></thead>
 <tbody>
 <tr><td>Solicitors</td><td>&pound;16.70</td><td class="sm-hide">&pound;20.17</td><td class="sm-hide down">&minus;6.3%</td><td class="down">&minus;3.2%</td></tr>
 <tr><td>Conveyancing</td><td>&pound;15.22</td><td class="sm-hide">&pound;12.98</td><td class="sm-hide down">&minus;2.5%</td><td class="down">&minus;6.1%</td></tr>
@@ -33,7 +33,7 @@ PAGES.append(dict(
 </div>
 <p class="note">Click prices: Peak Digital UK PPC Index, October 2026, volume-weighted across 25 high-volume commercial keywords per industry. Changes are the index's own month-on-month and year-on-year figures.</p>
 
-<p>The direction of travel is the interesting part. Conveyancing and solicitors both fell on the year, by 6.1% and 3.2%. Lettings and estate agency both rose, lettings sharply: up 71.9% on the year on head terms, and 99.0% on long-tail terms. Whatever is moving money into property-rental keywords is not moving it into conveyancing keywords.</p>
+<p>The direction of travel is the interesting part. Conveyancing and solicitors both fell on the year, by 6.1% and 3.2%. Lettings and estate agency both rose, lettings sharply: up 71.9% on the year on head terms, and 99.0% on the flat average. Whatever is moving money into property-rental keywords is not moving it into conveyancing keywords.</p>
 
 <h2>What &pound;1,000 a month buys</h2>
 <div class="tablewrap">
@@ -56,13 +56,13 @@ PAGES.append(dict(
 <p>Conveyancing is bought as a defined job at a known moment, and a large share of that buying is routed through comparison sites, lender panels and referrers who buy clicks in volume. That puts many bidders on the same small set of keywords, which is what a &pound;15 click price looks like. The work is also fixed-fee, so there is a ceiling on what a click can be worth: a conveyancer cannot pay &pound;300 for an enquiry and still make the fee work on a routine purchase.</p>
 <p>Estate agency is bought on commission, once per instruction, and instructions are won locally, on reputation, on a valuation visit and on the portals. The search auction is a smaller part of how an agent gets instructions, which is consistent with a &pound;1.58 click. The low click price does not make it the cheaper channel; it means fewer competitors are bidding there.</p>
 
-<h2>The long-tail exception</h2>
-<p>Conveyancing is one of six industries in the nineteen where long-tail keywords cost less per click than head terms: &pound;12.98 against &pound;15.22. One other industry is level. In the remaining twelve, the long tail costs more, which is the opposite of the usual advice.</p>
-<p>For estate agents the pattern is normal: &pound;1.77 on long-tail terms against &pound;1.58 on head terms. If you are an agent bidding on specific searches rather than "estate agents near me", you are paying a 12% premium for the specificity.</p>
+<h2>Where the flat average sits lower</h2>
+<p>Conveyancing is one of six industries in the nineteen where the flat average across the keyword basket is below the volume-weighted figure: &pound;12.98 against &pound;15.22. One other industry is level and in the remaining twelve the flat average is higher. The difference measures where a basket's expensive keywords sit against search volume, not whether specific searches are cheaper.</p>
+<p>For estate agents the flat average is &pound;1.77 against a volume-weighted &pound;1.58, a difference of 12%, which says the dear keywords in that basket carry less search volume than the cheap ones.</p>
 
 <h2>What to do with this</h2>
 <p>If you are a conveyancer, the click price is not the lever. At &pound;15.22 a click, the two things that decide whether the channel works are how many clicks become quote requests and how many quotes convert, and both of those are decided on the page and on the phone, not in the auction. Track the quote-to-instruction rate before you increase the budget; a 5% click-to-enquiry rate at this price is &pound;304 an enquiry, and no fee on a routine conveyance survives many of those.</p>
-<p>If you are an estate or lettings agent, the click is cheap and the risk sits elsewhere: in the follow-up, and in whether the valuation gets booked. Lettings is the fastest-moving vertical in the index after accountancy: up 71.9% on the year on head terms and 99.0% on long-tail terms, so a budget set on last year's prices now buys noticeably fewer clicks.</p>
+<p>If you are an estate or lettings agent, the click is cheap and the risk sits elsewhere: in the follow-up, and in whether the valuation gets booked. Lettings is the fastest-moving vertical in the index after accountancy: up 71.9% on the year on head terms and 99.0% on the flat average, so a budget set on last year's prices now buys noticeably fewer clicks.</p>
 
 <div class="cta">
 <h2>Want your own numbers against this?</h2>
@@ -72,7 +72,7 @@ PAGES.append(dict(
 
 <h2>Sources</h2>
 <ul>
-<li>Click prices, long-tail prices, month-on-month and year-on-year changes for conveyancing, solicitors, lettings agents and estate agents: Peak Digital UK PPC Index, October 2026.</li>
+<li>Click prices, flat-average prices, month-on-month and year-on-year changes for conveyancing, solicitors, lettings agents and estate agents: Peak Digital UK PPC Index, October 2026.</li>
 <li>Clicks per &pound;1,000 and cost per enquiry: ours, calculated from those index averages at 5%, 10% and 15% click-to-enquiry rates. The assumption is printed under the table.</li>
 <li>Structural explanation of the price gap: our reading of the two markets, not a published finding, and labelled as such in the text.</li>
 </ul>
