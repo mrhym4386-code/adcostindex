@@ -2,7 +2,7 @@
 """Build the static preview site: pillar page + two vertical pages."""
 import os, html, json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import content_more1, content_more2, content_more3, content_more4, content_more5, content_more6, content_more7
+import content_more1, content_more2, content_more3, content_more4, content_more5, content_more6, content_more7, content_more8
 
 OUT = os.environ.get("ACI_OUT") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 os.makedirs(OUT, exist_ok=True)
@@ -268,7 +268,7 @@ pillar_body = f"""
 <h3>2. The cheap-click industries are cheap for a reason</h3>
 <p>Mortgage brokers at &pound;1.40, car dealers at &pound;1.54 and estate agents at &pound;1.58 look like bargains. They are also the three verticals with the heaviest reliance on portals and comparison sites, where a click is the start of a long, low-intent journey. A cheap click that never books anything is the most expensive thing in the account.</p>
 <h3>3. Prices move fast, and one year is a long time</h3>
-<p>Accountants' clicks went up 96.5% year on year. Lettings agents' flat-average clicks went up 99.0%. Plumbers' head-term clicks fell 12.7% in a single month. Any budget set from last year's numbers is a guess, which is the reason this index is rebuilt every month.</p>
+<p>Accountants' clicks went up 96.5% year on year. Lettings agents' flat-average clicks went up 99.0%. Plumbers' head-term clicks fell 12.7% in a single month. Any budget set from last year's numbers is a guess, which is the reason this index is rebuilt every month. <a href="uk-click-price-volatility-24-months.html">The 24-month range in every vertical</a> shows how far each one has actually moved.</p>
 
 <div class="cta">
 <h2>Want your own numbers next to these?</h2>
@@ -476,7 +476,7 @@ pages = {
     "privacy.html": page("Privacy policy | Ad Cost Index", "How Ad Cost Index handles personal data and advertising cookies.", privacy_body),
 }
 
-for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES + content_more5.PAGES + content_more6.PAGES + content_more7.PAGES:
+for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES + content_more5.PAGES + content_more6.PAGES + content_more7.PAGES + content_more8.PAGES:
     pages[_p["slug"]] = page(_p["title"], _p["desc"], _p["body"])
 
 for name, content in pages.items():
