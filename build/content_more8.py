@@ -26,27 +26,27 @@ PAGES.append(dict(
 <h2>The range in every vertical</h2>
 <div class="tablewrap">
 <table>
-<thead><tr><th>Industry</th><th>24-month low</th><th>24-month high</th><th>Swing</th><th class="sm-hide">October 2026 in range</th><th>October 2026</th></tr></thead>
+<thead><tr><th>Industry</th><th>24-month range</th><th>Swing</th><th class="sm-hide">October 2026 in range</th><th>October 2026</th></tr></thead>
 <tbody>
-<tr><td>Mortgage brokers</td><td>&pound;0.92</td><td>&pound;2.26</td><td>145.7%</td><td class="sm-hide">36%</td><td>&pound;1.40</td></tr>
-<tr><td>Cosmetic dentistry</td><td>&pound;1.91</td><td>&pound;4.33</td><td>126.7%</td><td class="sm-hide">62%</td><td>&pound;3.42</td></tr>
-<tr><td>Accountants</td><td>&pound;7.18</td><td>&pound;15.44</td><td>115.0%</td><td class="sm-hide">100%</td><td>&pound;15.44</td></tr>
-<tr><td>Lettings agents</td><td>&pound;1.33</td><td>&pound;2.80</td><td>110.5%</td><td class="sm-hide">100%</td><td>&pound;2.80</td></tr>
-<tr><td>Private GP &amp; medical</td><td>&pound;8.55</td><td>&pound;15.29</td><td>78.8%</td><td class="sm-hide">6%</td><td>&pound;8.96</td></tr>
-<tr><td>B2B SaaS</td><td>&pound;5.04</td><td>&pound;9.00</td><td>78.6%</td><td class="sm-hide">11%</td><td>&pound;5.46</td></tr>
-<tr><td>Builders</td><td>&pound;3.40</td><td>&pound;6.07</td><td>78.5%</td><td class="sm-hide">39%</td><td>&pound;4.44</td></tr>
-<tr><td>Electricians</td><td>&pound;1.53</td><td>&pound;2.59</td><td>69.3%</td><td class="sm-hide">100%</td><td>&pound;2.59</td></tr>
-<tr><td>Estate agents</td><td>&pound;0.94</td><td>&pound;1.58</td><td>68.1%</td><td class="sm-hide">100%</td><td>&pound;1.58</td></tr>
-<tr><td>Conveyancing</td><td>&pound;11.29</td><td>&pound;17.77</td><td>57.4%</td><td class="sm-hide">61%</td><td>&pound;15.22</td></tr>
-<tr><td>Personal trainers</td><td>&pound;5.46</td><td>&pound;8.22</td><td>50.5%</td><td class="sm-hide">74%</td><td>&pound;7.49</td></tr>
-<tr><td>Roofers</td><td>&pound;3.84</td><td>&pound;5.55</td><td>44.5%</td><td class="sm-hide">77%</td><td>&pound;5.15</td></tr>
-<tr><td>Wedding venues</td><td>&pound;1.61</td><td>&pound;2.30</td><td>42.9%</td><td class="sm-hide">54%</td><td>&pound;1.98</td></tr>
-<tr><td>Insurance brokers</td><td>&pound;6.18</td><td>&pound;8.62</td><td>39.5%</td><td class="sm-hide">32%</td><td>&pound;6.96</td></tr>
-<tr><td>Car dealers</td><td>&pound;1.24</td><td>&pound;1.72</td><td>38.7%</td><td class="sm-hide">63%</td><td>&pound;1.54</td></tr>
-<tr><td>Solicitors</td><td>&pound;13.30</td><td>&pound;18.41</td><td>38.4%</td><td class="sm-hide">67%</td><td>&pound;16.70</td></tr>
-<tr><td>Recruitment agencies</td><td>&pound;1.24</td><td>&pound;1.70</td><td>37.1%</td><td class="sm-hide">91%</td><td>&pound;1.66</td></tr>
-<tr><td>Plumbers</td><td>&pound;4.08</td><td>&pound;5.58</td><td>36.8%</td><td class="sm-hide">53%</td><td>&pound;4.87</td></tr>
-<tr><td>Private dentists</td><td>&pound;3.07</td><td>&pound;4.16</td><td>35.5%</td><td class="sm-hide">76%</td><td>&pound;3.90</td></tr>
+<tr><td>Mortgage brokers</td><td>&pound;0.92&ndash;&pound;2.26</td><td>145.7%</td><td class="sm-hide">36%</td><td>&pound;1.40</td></tr>
+<tr><td>Cosmetic dentistry</td><td>&pound;1.91&ndash;&pound;4.33</td><td>126.7%</td><td class="sm-hide">62%</td><td>&pound;3.42</td></tr>
+<tr><td>Accountants</td><td>&pound;7.18&ndash;&pound;15.44</td><td>115.0%</td><td class="sm-hide">100%</td><td>&pound;15.44</td></tr>
+<tr><td>Lettings agents</td><td>&pound;1.33&ndash;&pound;2.80</td><td>110.5%</td><td class="sm-hide">100%</td><td>&pound;2.80</td></tr>
+<tr><td>Private GP &amp; medical</td><td>&pound;8.55&ndash;&pound;15.29</td><td>78.8%</td><td class="sm-hide">6%</td><td>&pound;8.96</td></tr>
+<tr><td>B2B SaaS</td><td>&pound;5.04&ndash;&pound;9.00</td><td>78.6%</td><td class="sm-hide">11%</td><td>&pound;5.46</td></tr>
+<tr><td>Builders</td><td>&pound;3.40&ndash;&pound;6.07</td><td>78.5%</td><td class="sm-hide">39%</td><td>&pound;4.44</td></tr>
+<tr><td>Electricians</td><td>&pound;1.53&ndash;&pound;2.59</td><td>69.3%</td><td class="sm-hide">100%</td><td>&pound;2.59</td></tr>
+<tr><td>Estate agents</td><td>&pound;0.94&ndash;&pound;1.58</td><td>68.1%</td><td class="sm-hide">100%</td><td>&pound;1.58</td></tr>
+<tr><td>Conveyancing</td><td>&pound;11.29&ndash;&pound;17.77</td><td>57.4%</td><td class="sm-hide">61%</td><td>&pound;15.22</td></tr>
+<tr><td>Personal trainers</td><td>&pound;5.46&ndash;&pound;8.22</td><td>50.5%</td><td class="sm-hide">74%</td><td>&pound;7.49</td></tr>
+<tr><td>Roofers</td><td>&pound;3.84&ndash;&pound;5.55</td><td>44.5%</td><td class="sm-hide">77%</td><td>&pound;5.15</td></tr>
+<tr><td>Wedding venues</td><td>&pound;1.61&ndash;&pound;2.30</td><td>42.9%</td><td class="sm-hide">54%</td><td>&pound;1.98</td></tr>
+<tr><td>Insurance brokers</td><td>&pound;6.18&ndash;&pound;8.62</td><td>39.5%</td><td class="sm-hide">32%</td><td>&pound;6.96</td></tr>
+<tr><td>Car dealers</td><td>&pound;1.24&ndash;&pound;1.72</td><td>38.7%</td><td class="sm-hide">63%</td><td>&pound;1.54</td></tr>
+<tr><td>Solicitors</td><td>&pound;13.30&ndash;&pound;18.41</td><td>38.4%</td><td class="sm-hide">67%</td><td>&pound;16.70</td></tr>
+<tr><td>Recruitment agencies</td><td>&pound;1.24&ndash;&pound;1.70</td><td>37.1%</td><td class="sm-hide">91%</td><td>&pound;1.66</td></tr>
+<tr><td>Plumbers</td><td>&pound;4.08&ndash;&pound;5.58</td><td>36.8%</td><td class="sm-hide">53%</td><td>&pound;4.87</td></tr>
+<tr><td>Private dentists</td><td>&pound;3.07&ndash;&pound;4.16</td><td>35.5%</td><td class="sm-hide">76%</td><td>&pound;3.90</td></tr>
 </tbody>
 </table>
 </div>
