@@ -2,7 +2,7 @@
 """Build the static preview site: pillar page + two vertical pages."""
 import os, html, json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import content_more1, content_more2, content_more3, content_more4, content_more5, content_more6, content_more7, content_more8
+import content_more1, content_more2, content_more3, content_more4, content_more5, content_more6, content_more7, content_more8, content_more9
 
 OUT = os.environ.get("ACI_OUT") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 os.makedirs(OUT, exist_ok=True)
@@ -476,7 +476,7 @@ pages = {
     "privacy.html": page("Privacy policy | Ad Cost Index", "How Ad Cost Index handles personal data and advertising cookies.", privacy_body),
 }
 
-for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES + content_more5.PAGES + content_more6.PAGES + content_more7.PAGES + content_more8.PAGES:
+for _p in content_more1.PAGES + content_more2.PAGES + content_more3.PAGES + content_more4.PAGES + content_more5.PAGES + content_more6.PAGES + content_more7.PAGES + content_more8.PAGES + content_more9.PAGES:
     pages[_p["slug"]] = page(_p["title"], _p["desc"], _p["body"])
 
 for name, content in pages.items():
