@@ -21,6 +21,15 @@ Netlify is the primary host; GitHub Pages is the mirror. Netlify rewrites the HT
 
 `build.py` writes to `build/site` by default. `ACI_OUT` overrides the output directory and `ACI_BASE` overrides the absolute base used in `sitemap.xml` and `robots.txt` (internal links are relative, so nothing else depends on it).
 
+## Deploy tokens
+
+The GitHub token is reused, not minted per run. A fine-grained token named "adcostindex deploy (reusable v2)" (Contents: read and write, only this repository, expires 29 December 2027) is kept in two places:
+
+- the agent's persistent workspace file `/workspace/.aci/github_token`, which is what the publish step reads;
+- the vault entry "GitHub PAT — adcostindex deploy", as the durable record.
+
+Minting a new GitHub token triggers an email verification code to the account owner, so do not create one unless the stored token actually fails with a 401. If it does fail, report that to main rather than minting silently. The Netlify personal access token is still minted per run and deleted afterwards; it sends no email.
+
 ## Publish
 
 ```bash
