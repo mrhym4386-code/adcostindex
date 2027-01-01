@@ -14,12 +14,22 @@ ACI_BASE="https://mrhym4386-code.github.io/adcostindex/" python3 build.py
 
 echo "== netlify"
 (cd site && zip -qr "$WORK/site.zip" .)
-curl -sS -X POST \
+NETLIFY_OK=1
+NL_OUT=$(curl -sS -X POST \
   -H "Authorization: Bearer $NETLIFY_TOKEN" \
   -H "Content-Type: application/zip" \
   --data-binary @"$WORK/site.zip" \
-  "https://api.netlify.com/api/v1/sites/b3ee3d7b-4c3f-4d03-9bda-24016fb3e4a7/deploys" \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); print('deploy', d.get('id'), d.get('state'))"
+  "https://api.netlify.com/api/v1/sites/b3ee3d7b-4c3f-4d03-9bda-24016fb3e4a7/deploys")
+printf '%s' "$NL_OUT" | python3 -c "
+import json,sys
+try:
+    d=json.load(sys.stdin)
+except Exception:
+    print('netlify deploy FAILED: unreadable response'); sys.exit(1)
+if d.get('error'):
+    print('netlify deploy FAILED:', d['error']); sys.exit(1)
+print('deploy', d.get('id'), d.get('state'))
+" || NETLIFY_OK=0
 
 echo "== github pages"
 cd "$DIR"
@@ -35,3 +45,8 @@ sleep 20
 for u in https://adcostindex.netlify.app/ https://mrhym4386-code.github.io/adcostindex/; do
   echo "$(curl -s -o /dev/null -w '%{http_code}' "$u") $u"
 done
+
+if [ "$NETLIFY_OK" != "1" ]; then
+  echo "WARNING: the Netlify deploy did not happen. The GitHub mirror was published; the primary host is stale." >&2
+  exit 1
+fi
