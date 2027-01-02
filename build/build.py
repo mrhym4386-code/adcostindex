@@ -10,30 +10,31 @@ os.makedirs(OUT, exist_ok=True)
 BASE = os.environ.get("ACI_BASE", "https://adcostindex.netlify.app/")
 CANON = os.environ.get("ACI_CANON", "https://adcostindex.netlify.app/")
 
-UPDATED = "21 December 2026"
-DATA_MONTH = "October 2026"
+UPDATED = "2 January 2027"
+DATA_MONTH = "November 2026"
+OCT_MONTH = "October 2026"
 
-# Peak Digital UK PPC Index, October 2026 (free to quote with attribution)
+# Peak Digital UK PPC Index, November 2026 (free to quote with attribution)
 CPC = [
-    ("Solicitors", 16.70, 20.17, -6.3, -3.2),
-    ("Accountants", 15.44, 16.26, 21.7, 96.5),
-    ("Conveyancing", 15.22, 12.98, -2.5, -6.1),
-    ("Private GP & medical", 8.96, 11.05, -9.3, -19.8),
-    ("Personal trainers", 7.49, 6.89, -8.9, 8.2),
-    ("Insurance brokers", 6.96, 6.96, 1.5, -13.5),
-    ("B2B SaaS", 5.46, 14.93, -34.0, -30.7),
-    ("Roofers", 5.15, 5.66, -2.8, 19.5),
-    ("Plumbers", 4.87, 4.76, -12.7, 4.3),
-    ("Builders", 4.44, 7.81, 30.4, -11.8),
-    ("Private dentists", 3.90, 4.30, -1.5, 17.5),
-    ("Cosmetic dentistry", 3.42, 3.06, -11.2, -4.5),
-    ("Lettings agents", 2.80, 2.87, 21.1, 71.9),
-    ("Electricians", 2.59, 2.00, 15.5, 48.0),
-    ("Wedding venues", 1.98, 1.89, 6.4, 2.7),
-    ("Recruitment agencies", 1.66, 1.79, 10.1, 12.7),
-    ("Estate agents", 1.58, 1.77, 10.2, 13.6),
-    ("Car dealers", 1.54, 3.27, 8.3, 8.4),
-    ("Mortgage brokers", 1.40, 1.49, -5.0, -18.2),
+    ("Conveyancing", 17.26, 14.86, 9.9, -4.5),
+    ("Accountants", 16.28, 16.72, 4.5, 91.5),
+    ("Solicitors", 16.18, 22.44, 3.1, -1.9),
+    ("Private GP & medical", 9.68, 11.72, 1.6, -16.1),
+    ("Personal trainers", 7.28, 7.33, 11.7, -0.4),
+    ("Insurance brokers", 7.23, 7.23, 3.9, -5.9),
+    ("Roofers", 6.42, 6.85, 24.8, 39.0),
+    ("B2B SaaS", 6.08, 14.81, -10.0, -20.1),
+    ("Plumbers", 4.97, 5.35, -3.4, 9.9),
+    ("Builders", 4.37, 7.84, -0.2, -10.7),
+    ("Private dentists", 4.37, 4.77, 11.5, 22.9),
+    ("Cosmetic dentistry", 3.68, 3.28, 7.6, -15.1),
+    ("Lettings agents", 3.06, 2.96, 2.3, 82.7),
+    ("Electricians", 2.54, 1.94, 1.5, 23.9),
+    ("Wedding venues", 2.34, 2.23, 18.5, 11.9),
+    ("Mortgage brokers", 1.96, 2.07, 37.4, 30.3),
+    ("Car dealers", 1.75, 3.34, -47.9, -48.0),
+    ("Recruitment agencies", 1.59, 1.71, -7.8, 0.8),
+    ("Estate agents", 1.56, 1.80, 22.7, 15.8),
 ]
 
 # Upscale Lead Marketing, UK cost per lead by sector, October 2026
@@ -221,17 +222,17 @@ impl_rows = "\n".join(
 
 pillar_body = f"""
 <h1>What a Google Ads click costs in the UK, industry by industry</h1>
-<p class="lede">The October 2026 index: average cost per click across 19 UK industries, what that works out to per enquiry, and the conversion rate you need to make the numbers stack up.</p>
-<div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated {UPDATED}</span><span>19 industries, 462 keywords</span></div>
+<p class="lede">The November 2026 index: average cost per click across 19 UK industries, what that works out to per enquiry, and the conversion rate you need to make the numbers stack up.</p>
+<div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated {UPDATED}</span><span>19 industries, 475 keywords</span></div>
 
-<p>Across the 19 industries tracked, the average cost per click in October 2026 was <strong>&pound;4.53</strong>. The cheapest clicks were mortgage brokers at &pound;1.40. The most expensive were solicitors at &pound;16.70, and the flat average across their keyword basket is even higher, at &pound;20.17. The two averages are explained on <a href="one-keyword-basket-two-click-prices.html">this page</a>.</p>
+<p>Across the 19 industries tracked, the average cost per click in November 2026 was <strong>&pound;4.76</strong>. The cheapest clicks were estate agents at &pound;1.56. The most expensive were conveyancing at &pound;17.26, ahead of accountants and solicitors for the first time. Where a basket's flat average runs above its volume-weighted price the gap is worth understanding: solicitors are &pound;16.18 on the volume-weighted measure and &pound;22.44 on the flat one. The two averages are explained on <a href="one-keyword-basket-two-click-prices.html">this page</a>.</p>
 
 <p>A click price on its own tells a business owner very little. What matters is how many clicks &pound;1,000 buys, and how many of those turn into an enquiry you can answer. Both columns are in the table below.</p>
 
 <div class="keyfig">
-<div><b>&pound;4.53</b><small>Average click, 19 industries</small></div>
-<div><b>&pound;16.70</b><small>Most expensive: solicitors</small></div>
-<div><b>&pound;1.40</b><small>Cheapest: mortgage brokers</small></div>
+<div><b>&pound;4.76</b><small>Average click, 19 industries</small></div>
+<div><b>&pound;17.26</b><small>Most expensive: conveyancing</small></div>
+<div><b>&pound;1.56</b><small>Cheapest: estate agents</small></div>
 </div>
 
 <h2>The full index</h2>
@@ -246,8 +247,8 @@ pillar_body = f"""
 <p class="note">Click prices: Peak Digital UK PPC Index, {DATA_MONTH}, volume-weighted across each industry's high-volume commercial keywords. The last two columns are ours: clicks per &pound;1,000 is &pound;1,000 divided by the average click; cost per enquiry assumes 10% of clicks become an enquiry. Change on year is the index's own figure.</p>
 
 <h2>What &pound;1,000 a month actually buys</h2>
-<p>At the UK average of &pound;4.53, &pound;1,000 buys about 220 clicks a month, or roughly seven a day. If one in ten of those clicks becomes an enquiry, that is 22 enquiries. If one in twenty does, it is 11. The click price is fixed by the auction; the conversion rate is the only part you control, and it moves the cost per enquiry more than any bidding tactic.</p>
-<p>This is why two plumbers paying the same &pound;4.87 a click can end up with lead costs of &pound;24 and &pound;97. The difference is not the account. It is the landing page, the phone number being answered, and whether the ad promised something the page delivers.</p>
+<p>At the UK average of &pound;4.76, &pound;1,000 buys about 210 clicks a month, or roughly seven a day. If one in ten of those clicks becomes an enquiry, that is 21 enquiries. If one in twenty does, it is 10. The click price is fixed by the auction; the conversion rate is the only part you control, and it moves the cost per enquiry more than any bidding tactic.</p>
+<p>This is why two plumbers paying the same &pound;4.97 a click can end up with lead costs of &pound;25 and &pound;99. The difference is not the account. It is the landing page, the phone number being answered, and whether the ad promised something the page delivers.</p>
 
 <h2>The conversion rate the market price implies</h2>
 <p>Independent UK benchmark data puts the market average cost per lead on Google at about &pound;70 for plumbing, roofing and solar, &pound;56 for dentists, &pound;72 for accountants and &pound;101 for solicitors. Divide the click price by those lead costs and you get the conversion rate an average campaign is running at.</p>
@@ -260,15 +261,15 @@ pillar_body = f"""
 </table>
 </div>
 <p class="note">Market cost per lead: Upscale Lead Marketing's UK sector benchmarks (October 2026), which convert WordStream by LocaliQ's published US averages at 77p to the dollar. Implied rate is our division of click price by lead cost.</p>
-<p>The pattern is worth sitting with. Plumbers, roofers and dentists only need about 7% of clicks to become enquiries for their lead cost to land on the market average. Solicitors need around 17%, and accountants around 21%. Their clicks are so expensive that the published lead cost only works if a large share of clicks convert, which is why legal and accountancy campaigns live or die on landing pages and intake, not on keyword lists.</p>
+<p>The pattern is worth sitting with. Plumbers and dentists only need about 7% to 8% of clicks to become enquiries for their lead cost to land on the market average, and roofers about 9%. Solicitors need around 16%, and accountants around 23%. Their clicks are so expensive that the published lead cost only works if a large share of clicks convert, which is why legal and accountancy campaigns live or die on landing pages and intake, not on keyword lists.</p>
 
 <h2>Three things the index shows that most accounts ignore</h2>
 <h3>1. Two averages of one basket, and they disagree</h3>
-<p>Every industry here is tracked with a basket of 23 to 25 keywords, and the index reports two averages of that one basket: one weighted by search volume, one flat. In 12 of the 19 industries the flat average is the higher of the two. B2B SaaS is the extreme case, &pound;14.93 against &pound;5.46; builders are &pound;7.81 against &pound;4.44, and solicitors &pound;20.17 against &pound;16.70. The gap measures how the expensive keywords sit against search volume rather than a difference between two keyword sets, and <a href="one-keyword-basket-two-click-prices.html">this page works through what that does to a benchmark comparison</a>.</p>
+<p>Every industry here is tracked with a basket of 23 to 25 keywords, and the index reports two averages of that one basket: one weighted by search volume, one flat. In 13 of the 19 industries the flat average is the higher of the two. B2B SaaS is the extreme case, &pound;14.81 against &pound;6.08; builders are &pound;7.84 against &pound;4.37, and solicitors &pound;22.44 against &pound;16.18. The gap measures how the expensive keywords sit against search volume rather than a difference between two keyword sets, and <a href="one-keyword-basket-two-click-prices.html">this page works through what that does to a benchmark comparison</a>.</p>
 <h3>2. The cheap-click industries are cheap for a reason</h3>
-<p>Mortgage brokers at &pound;1.40, car dealers at &pound;1.54 and estate agents at &pound;1.58 look like bargains. They are also the three verticals with the heaviest reliance on portals and comparison sites, where a click is the start of a long, low-intent journey. A cheap click that never books anything is the most expensive thing in the account.</p>
+<p>Estate agents at &pound;1.56, recruitment agencies at &pound;1.59 and car dealers at &pound;1.75 look like bargains. The first and the third lean heaviest on portals and comparison sites, where a click is the start of a long, low-intent journey. A cheap click that never books anything is the most expensive thing in the account.</p>
 <h3>3. Prices move fast, and one year is a long time</h3>
-<p>Accountants' clicks went up 96.5% year on year. Lettings agents' flat-average clicks went up 99.0%. Plumbers' head-term clicks fell 12.7% in a single month. Any budget set from last year's numbers is a guess, which is the reason this index is rebuilt every month. <a href="uk-click-price-volatility-24-months.html">The 24-month range in every vertical</a> shows how far each one has actually moved.</p>
+<p>Accountants' clicks went up 91.5% year on year and lettings agents' 82.7%. Car dealers' clicks fell 47.9% in a single month. Any budget set from last year's numbers is a guess, which is the reason this index is rebuilt every month. <a href="uk-click-price-volatility-24-months.html">The 24-month range in every vertical</a> shows how far each one has actually moved.</p>
 
 <div class="cta">
 <h2>Want your own numbers next to these?</h2>
@@ -288,13 +289,14 @@ pillar_body = f"""
 <li><a href="meta-ads-cost-uk.html">What Meta ads cost in the UK</a> &mdash; CPC and CPM by sector, and the learning-phase floor.</li>
 <li>Vertical guides: <a href="google-ads-for-plumbers-uk.html">plumbers</a>, <a href="google-ads-for-solicitors-uk.html">solicitors</a>, <a href="google-ads-for-dentists-uk.html">dentists</a>, <a href="google-ads-for-roofers-uk.html">roofers</a>, <a href="google-ads-for-electricians-uk.html">electricians</a>.</li>
 </ul>
+<p class="note">The vertical guides linked above still quote October 2026 figures and are being updated to November.</p>
 """
 
 # ---------------------------------------------------------------- plumbers
 plumb_body = f"""
 <h1>Google Ads for plumbers in the UK: click, lead and booked job costs</h1>
 <p class="lede">Plumbing clicks averaged &pound;4.87 in October 2026. Here is what that turns into at the enquiry and the booked job, and which services can carry it.</p>
-<div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated 23 December 2026</span><span>6 min read</span></div>
+<div class="meta"><span>Data: {OCT_MONTH}</span><span>Updated 23 December 2026</span><span>6 min read</span></div>
 
 <div class="keyfig">
 <div><b>&pound;4.87</b><small>Average click</small></div>
@@ -357,7 +359,7 @@ plumb_body = f"""
 
 <h2>Sources</h2>
 <ul>
-<li>Click prices: Peak Digital UK PPC Index, {DATA_MONTH}.</li>
+<li>Click prices: Peak Digital UK PPC Index, {OCT_MONTH}.</li>
 <li>Lead costs by service: Upscale Lead Marketing, UK cost per lead by sector, October 2026. Job values by service: Upscale Lead Marketing, plumbing and heating lead generation page, accessed 23 December 2026.</li>
 <li>Channel lead costs and cost per booked job: Tradesmith, cost per lead for UK tradespeople, June 2026.</li>
 </ul>
@@ -367,7 +369,7 @@ plumb_body = f"""
 sol_body = f"""
 <h1>Google Ads for solicitors: what a case costs to win</h1>
 <p class="lede">Solicitors pay more per click than any other UK industry: &pound;16.70 on average, &pound;20.17 on the flat average of the same keywords. At those prices the arithmetic of a case changes completely.</p>
-<div class="meta"><span>Data: {DATA_MONTH}</span><span>Updated {UPDATED}</span><span>6 min read</span></div>
+<div class="meta"><span>Data: {OCT_MONTH}</span><span>Updated {UPDATED}</span><span>6 min read</span></div>
 
 <div class="keyfig">
 <div><b>&pound;16.70</b><small>Average click, highest of 19</small></div>
@@ -417,7 +419,7 @@ sol_body = f"""
 
 <h2>Sources</h2>
 <ul>
-<li>Click prices: Peak Digital UK PPC Index, {DATA_MONTH}.</li>
+<li>Click prices: Peak Digital UK PPC Index, {OCT_MONTH}.</li>
 <li>Market cost per lead for solicitors: Upscale Lead Marketing, UK cost per lead by sector, October 2026.</li>
 </ul>
 """
@@ -460,8 +462,8 @@ privacy_body = f"""
 
 pages = {
     "index.html": page(
-        "UK Google Ads costs by industry, October 2026 | Ad Cost Index",
-        "Average Google Ads cost per click across 19 UK industries in October 2026, with cost per enquiry and the conversion rate the market price implies.",
+        "UK Google Ads costs by industry, November 2026 | Ad Cost Index",
+        "Average Google Ads cost per click across 19 UK industries in November 2026, with cost per enquiry and the conversion rate the market price implies.",
         pillar_body),
     "google-ads-for-plumbers-uk.html": page(
         "Google Ads for plumbers UK: click, lead and booked job costs | Ad Cost Index",
